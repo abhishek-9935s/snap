@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "SnapCatalog",
+    "slug": "snapcatalog",
+    "scheme": "snapcatalog",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0F172A",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.snapcatalog.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "SnapCatalog uses the camera to scan handwritten kaccha parcha bills.",
+        "NSMicrophoneUsageDescription": "SnapCatalog uses the microphone for Hinglish voice stock and billing commands."
+      }
+    },
+    "android": {
+      "package": "in.snapcatalog.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F172A"
+      },
+      "permissions": ["CAMERA", "RECORD_AUDIO"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Allow SnapCatalog to photograph handwritten supplier bills."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SnapCatalog",
+  "description": "Voice-first Hinglish and Hindi inventory & handwritten bill (kaccha parcha) scanner with Quick Bill UPI QR generation for kirana stores.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
